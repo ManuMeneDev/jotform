@@ -7,4 +7,6 @@ $baseDir = dirname($vendorDir);
 
 return array(
     'Composer\\InstalledVersions' => $vendorDir . '/composer/InstalledVersions.php',
+    'JotForm' => $vendorDir . '/jotform/jotform-api-php/JotForm.php',
+    'JotFormException' => $vendorDir . '/jotform/jotform-api-php/JotForm.php',
 );

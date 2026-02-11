@@ -22,6 +22,8 @@ class ComposerStaticInit47d81f3f54e412321ff25dde2e1adf83
 
     public static $classMap = array (
         'Composer\\InstalledVersions' => __DIR__ . '/..' . '/composer/InstalledVersions.php',
+        'JotForm' => __DIR__ . '/..' . '/jotform/jotform-api-php/JotForm.php',
+        'JotFormException' => __DIR__ . '/..' . '/jotform/jotform-api-php/JotForm.php',
     );
 
     public static function getInitializer(ClassLoader $loader)

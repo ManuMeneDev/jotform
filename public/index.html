@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <title>Library</title>
+        <script src="https://js.jotform.com/JotForm.js"></script>   
+    </head>
+    <body>
+        <script>
+            // Replace 'YOUR_API_KEY' with the user's actual API key
+            JF.initialize({
+            apiKey: ""
+            });
+
+            JF.getUser(function(response) {
+            console.log(response);
+            const el = document.getElementById("root");
+            
+            Object.keys(response).forEach(key => {
+                const value = response[key];
+                const textNode = document.createTextNode(key+": "+value+ " ");
+                el.appendChild(textNode);
+                const br = document.createElement("br");
+                el.appendChild(br);
+                console.log(`Key: ${key}, Value: ${value}`);
+            });
+
+           // document.getElementById("root").innerHTML= JSON.stringify(response);
+            // Process user details here
+            });
+
+        </script>
+        <div id="root"></div>
+    </body>
+</html>
